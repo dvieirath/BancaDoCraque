@@ -73,18 +73,18 @@ Um aplicativo mobile de e-commerce desenvolvido em React Native para venda de ca
 
 1. **Instalar dependências:**
    ```bash
-   npm install
+   npx install
    ```
 
 2. **Executar o projeto:**
    ```bash
-   npm start
+   npx start
    ```
 
 3. **Executar no dispositivo:**
    ```bash
-   npm run android  # Para Android
-   npm run ios      # Para iOS
+   npx run android  # Para Android
+   npx run ios      # Para iOS
    ```
 
 ## 📁 Estrutura do Projeto
